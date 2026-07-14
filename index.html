@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Endereço</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <div id="toast" class="toast hidden"></div>
+    <form id="userform">
+        <h2 class="form-title"><i class="fa-solid fa-map-location-dot"></i> Consultar Endereço</h2>
+
+        <div class="input-group">
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="text" id="cep" placeholder="CEP (00000-000)" maxlength="9" required>
+        </div>
+
+        <div class="input-group">
+            <i class="fa-solid fa-house"></i>
+            <input type="text" id="rua" placeholder="Rua" readonly>
+        </div>
+
+        <div class="input-group">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <input type="text" id="bairro" placeholder="Bairro" readonly>
+        </div>
+
+        <div class="input-group">
+            <i class="fa-solid fa-city"></i>
+            <input type="text" id="cidade" placeholder="Cidade" readonly>
+        </div>
+
+        <button type="submit" id="btn-salvar">
+            <i class="fa-solid fa-floppy-disk"></i> Salvar Dados
+        </button>
+    </form>
+    <script src="scripts.js" defer></script>
+</body>
+</html>

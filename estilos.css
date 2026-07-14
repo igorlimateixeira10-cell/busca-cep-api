@@ -1,0 +1,49 @@
+:root { --primary-color: #6366f1; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top left, #1e293b, #0f172a);
+    display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;
+}
+
+#userform {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    padding: 40px; border-radius: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    width: 350px; display: flex; flex-direction: column; gap: 20px;
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+.form-title { 
+    color: #000000; text-align: center; font-weight: 800; font-size: 1.8rem; 
+    margin-bottom: 25px; letter-spacing: -0.5px; text-shadow: 2px 2px 4px rgba(0,0,0,0.1); 
+    background: white; padding: 10px; border-radius: 10px;
+}
+
+.input-group { position: relative; display: flex; align-items: center; }
+.input-group i { position: absolute; left: 15px; color: #ffffff; opacity: 0.7; }
+
+input {
+    background: rgba(255, 255, 255, 0.1); padding: 15px 15px 15px 45px;
+    border: 2px solid rgba(255, 255, 255, 0.1); border-radius: 15px;
+    font-size: 16px; color: white; width: 100%; box-sizing: border-box; transition: 0.4s;
+}
+input:focus { border-color: var(--primary-color); outline: none; }
+input[readonly] { border-style: dashed; }
+
+button {
+    padding: 15px; background: var(--primary-color); color: white;
+    border: none; border-radius: 15px; font-weight: bold; cursor: pointer; transition: 0.4s;
+}
+button:hover { background: #4f46e5; box-shadow: 0 0 20px rgba(99, 102, 241, 0.5); }
+
+.toast {
+    position: fixed; bottom: 20px; right: 20px; padding: 15px 25px;
+    color: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: opacity 0.4s; z-index: 1000;
+}
+.hidden { opacity: 0; pointer-events: none; }
